@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# DVC
+.dvc/
+.dvcignore
+.cache/
+*.lock
+
+# MLflow
+mlruns/
+
+# Data
+data/raw/
+data/processed/
+data/embeddings/
+
+# Models
+models/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
